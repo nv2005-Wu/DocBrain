@@ -1,0 +1,54 @@
+# --- 通用 ---
+.DS_Store
+Thumbs.db
+*.log
+*.pyc
+
+# --- IDE / 工具缓存（不含项目数据）---
+.idea/
+.vscode/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+.workbuddy/
+# 实验与临时脚本
+backend/diag_*.py
+backend/exp_*.py
+/tmp/
+
+# --- 后端 ---
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.pytest_cache/
+backend/.ruff_cache/
+backend/*.db
+backend/*.db-wal
+backend/*.db-shm
+backend/tmp_*/
+# 版面分析模型（约 72MB）单独下载，不入库
+backend/models/
+backend/samples/
+# 真实凭据只放本地，不入库（示例文件 .env.example 入库）
+backend/.env
+backend/.env.*
+!backend/.env.example
+backend/htmlcov/
+backend/.coverage
+
+# --- 前端 ---
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+frontend/.eslintcache
+frontend/next-env.d.ts
+
+# --- 评测数据（原始语料含版权与个人信息，缓存体积大，全部不入库）---
+eval_data/
+
+# --- 运行时 ---
+storage/
+*.tsbuildinfo

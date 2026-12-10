@@ -49,6 +49,9 @@ frontend/next-env.d.ts
 # --- 评测数据（原始语料含版权与个人信息，缓存体积大，全部不入库）---
 eval_data/
 
+# --- 内部文档（不公开）---
+docs/
+
 # --- 运行时 ---
 storage/
 *.tsbuildinfo
